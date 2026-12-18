@@ -9,7 +9,7 @@ If you want to contribute, you can send me `fnxf_xiii_2_variants.txt`, `fnxf_xii
 
 A settings menu at the first start (smash A button after launching homebrew to show it again), with separate graphics settings for handheld and docked:
 
-- Language: English, German, French, Spanish, Italian, and the language packs in `/switch/fnxf_xiii-2/lang` (below)
+- Language: English, Korean, Traditional Chinese (Tw, Hk) and the language packs in `/switch/fnxf_xiii-2/lang` (below)
 - Frame interval: 1 to 4 display refreshes a frame (2, the default, is 30 FPS; 1 is 60 FPS at 60 Hz)
 - Resolution of the 3D scene: 1024x576, 1280x720 (the game's own, the default), 1600x900, 1920x1080
 - Dynamic resolution (the default: down to 50% of the resolution)
@@ -30,9 +30,9 @@ Game on Xbox 360 already had bad performance, this release doesn't magically mak
 
 ## Required game files
 
-The Xbox 360 release with Title ID `53510806` and Media ID `02E81F15`, and its Title Update 6 (so version is 0.0.6.11): the port is made for the updated game and does not work without it.
+The Xbox 360 release with Title ID `53510806` and Media ID `0A8F2A8A`, and its Title Update 5 (so version is 0.0.5.8): the port is made for the updated game and does not work without it.
 
-Its texts are in English, German, French, Spanish and Italian. More languages through language packs, more below.
+Its texts are in English, Korean and Traditional Chinese. More languages through language packs, more below.
 
 Skip to "Game data" section if you downloaded NRO from Releases.
 
@@ -254,6 +254,7 @@ Each keeps its own licence in its folder.
 
 ## Thanks
 
+- recomp-nx for master (upstream) repository
 - masterspike52 for reNut
 - Tom Clay and the ReXGlue contributors
 - the Xenia and Xenia Canary teams
