@@ -642,11 +642,15 @@ bool SameConversions(const char *a, const char *b) {
 }
 
 void BuildChoices() {
-  g_choices.clear();
-  for (int i = 0; i < kLanguageCount; i++)
+  // EZK native languages; keep the port's own menu text in English.
+  const auto add_native = [](const char *key, const char *name, uint32_t xbox) {
     g_choices.push_back(
-        {kLanguages[i].key, kLanguages[i].name, kLanguages[i].xbox, "", kStrings[i], kAchStrings[i], kDbgStrings[i], i});
-  g_packs = fnxf_xiii_2::ListLangPacks();
+        {key, name, xbox, "", kStrings[0], kAchStrings[0], kDbgStrings[0], 0});
+  };
+  add_native("english", "English", kLanguages[0].xbox);
+  add_native("taiwan", "Traditional Chinese", 8u);
+  add_native("korean", "Korean", 7u);
+  g_packs.clear();  // EZK build: no external language packs.
   for (const fnxf_xiii_2::LangPack &p : g_packs) {
     int base = 0;
     for (int i = 0; i < kLanguageCount; i++)
